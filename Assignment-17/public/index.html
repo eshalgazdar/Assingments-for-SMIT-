@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Real-Time Chat Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Real-Time Chat</h1>
+
+        <p class="subtitle">
+            Connect and communicate with your classmates.
+        </p>
+
+        <div class="join-section">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your username"
+                maxlength="50"
+            >
+
+            <select id="room">
+
+                <option value="Class A">Class A</option>
+
+                <option value="Class B">Class B</option>
+
+            </select>
+
+            <button onclick="joinRoom()">
+                Join Room
+            </button>
+
+        </div>
+
+        <p id="status">Not connected</p>
+
+        <div class="chat-layout">
+
+            <div class="chat-section">
+
+                <h2>Messages</h2>
+
+                <div id="messages"></div>
+
+                <form id="chatForm">
+
+                    <input
+                        type="text"
+                        id="message"
+                        placeholder="Type your message..."
+                        autocomplete="off"
+                        maxlength="500"
+                    >
+
+                    <button type="submit">
+                        Send
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div class="users-section">
+
+                <h2>Online Users</h2>
+
+                <ul id="users"></ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="client.js"></script>
+
+</body>
+
+</html>
