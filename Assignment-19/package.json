@@ -1,0 +1,21 @@
+{
+  "name": "assignment19",
+  "version": "1.0.0",
+  "description": "Online Fitness Membership System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "stripe": "^23.4.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@stripe/cli-win32-x64": "^1.57.0",
+    "nodemon": "^3.1.14"
+  }
+}

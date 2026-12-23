@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5fb;
+    color: #222;
+}
+
+header {
+    background: #25215c;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 45px 15px 25px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.plans {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #666;
+    min-height: 45px;
+    line-height: 1.5;
+}
+
+.card h3 {
+    font-size: 30px;
+    margin: 20px 0 8px;
+    color: #5549e8;
+}
+
+.small {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #6255f5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4034cb;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.payment-section {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.payment-section h2 {
+    margin-bottom: 20px;
+}
+
+#status {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#details {
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    background: #25215c;
+    color: white;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+
+    .plans {
+        padding: 15px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .payment-section {
+        margin: 20px 15px;
+    }
+
+}
